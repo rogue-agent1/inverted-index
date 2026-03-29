@@ -1,13 +1,9 @@
-# Inverted Index
+# inverted-index
 
-Inverted Index — zero-dependency, single-file Python CLI.
+Inverted index with boolean queries. Single-file Python CLI, zero dependencies.
 
 ## Usage
 
 ```bash
-python3 inverted_idx.py --help
+python3 inverted_idx.py
 ```
-
-## License
-
-MIT
